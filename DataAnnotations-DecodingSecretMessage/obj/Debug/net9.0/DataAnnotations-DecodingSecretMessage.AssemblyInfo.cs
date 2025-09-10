@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DataAnnotations-DecodingSecretMessage")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f9276a9474f293d8c7eaaa6e6453ca283583df68")]
 [assembly: System.Reflection.AssemblyProductAttribute("DataAnnotations-DecodingSecretMessage")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DataAnnotations-DecodingSecretMessage")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
