@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "r+Fy3b7rfcM=",
+  "success": true,
+  "projectFilePath": "c:\\source\\repos\\_Samples and Demos\\DataAnnotations\\DataAnnotations-DecodingSecretMessage\\DataAnnotations-DecodingSecretMessage.csproj",
+  "expectedPackageFiles": [
+    "c:\\.nuget\\packages\\htmlagilitypack\\1.12.2\\htmlagilitypack.1.12.2.nupkg.sha512"
+  ],
+  "logs": []
+}
